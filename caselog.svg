@@ -9,7 +9,7 @@
 <line x1="100" y1="190" x2="100" y2="168" stroke="#334155" stroke-width="2" stroke-dasharray="3 3"/>
 <circle cx="100" cy="190" r="8" fill="#0b1120" stroke="#334155" stroke-width="3"/>
 <circle cx="100" cy="190" r="5" fill="#a78bfa" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.046;0.066;.97;1" dur="14s" repeatCount="indefinite"/></circle>
-<g><path d="M38 106 h40 l6 -8 h78 v78 h-124z" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+<g><animate attributeName="opacity" values=".18;.18;1;1;.18" keyTimes="0;0.046;0.066;.97;1" dur="14s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 -14;0 -14;0 0;0 0;0 -14" keyTimes="0;0.046;0.066;.97;1" dur="14s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1;.4 0 .6 1" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 -3;0 0" dur="3.2s" begin="0.00s" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/><path d="M38 106 h40 l6 -8 h78 v78 h-124z" fill="#111827" stroke="#334155" stroke-width="1.5"/>
 <text x="46" y="122" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#64748b">CASE 01 · AUG</text>
 <text x="46" y="140" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#f8fafc">InsightFlow</text>
 <text x="46" y="152" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" fill="#94a3b8">AI Builders 2026</text>
@@ -17,7 +17,7 @@
 <line x1="217" y1="190" x2="217" y2="212" stroke="#334155" stroke-width="2" stroke-dasharray="3 3"/>
 <circle cx="217" cy="190" r="8" fill="#0b1120" stroke="#334155" stroke-width="3"/>
 <circle cx="217" cy="190" r="5" fill="#14b8a6" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.181;0.201;.97;1" dur="14s" repeatCount="indefinite"/></circle>
-<g><path d="M155 220 h40 l6 -8 h78 v78 h-124z" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+<g><animate attributeName="opacity" values=".18;.18;1;1;.18" keyTimes="0;0.181;0.201;.97;1" dur="14s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 14;0 14;0 0;0 0;0 14" keyTimes="0;0.181;0.201;.97;1" dur="14s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1;.4 0 .6 1" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 -3;0 0" dur="3.2s" begin="0.45s" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/><path d="M155 220 h40 l6 -8 h78 v78 h-124z" fill="#111827" stroke="#334155" stroke-width="1.5"/>
 <text x="163" y="236" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#64748b">CASE 02 · SEP</text>
 <text x="163" y="254" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#f8fafc">VaultOS</text>
 <text x="163" y="266" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" fill="#94a3b8">OpenServ SERV 01</text>
@@ -25,7 +25,7 @@
 <line x1="333" y1="190" x2="333" y2="168" stroke="#334155" stroke-width="2" stroke-dasharray="3 3"/>
 <circle cx="333" cy="190" r="8" fill="#0b1120" stroke="#334155" stroke-width="3"/>
 <circle cx="333" cy="190" r="5" fill="#14b8a6" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.315;0.335;.97;1" dur="14s" repeatCount="indefinite"/></circle>
-<g><path d="M271 106 h40 l6 -8 h78 v78 h-124z" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+<g><animate attributeName="opacity" values=".18;.18;1;1;.18" keyTimes="0;0.315;0.335;.97;1" dur="14s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 -14;0 -14;0 0;0 0;0 -14" keyTimes="0;0.315;0.335;.97;1" dur="14s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1;.4 0 .6 1" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 -3;0 0" dur="3.2s" begin="0.90s" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/><path d="M271 106 h40 l6 -8 h78 v78 h-124z" fill="#111827" stroke="#334155" stroke-width="1.5"/>
 <text x="279" y="122" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#64748b">CASE 03 · OCT</text>
 <text x="279" y="140" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#f8fafc">Keel</text>
 <text x="279" y="152" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" fill="#94a3b8">Colosseum World's Fair</text>
@@ -33,7 +33,7 @@
 <line x1="450" y1="190" x2="450" y2="212" stroke="#334155" stroke-width="2" stroke-dasharray="3 3"/>
 <circle cx="450" cy="190" r="8" fill="#0b1120" stroke="#334155" stroke-width="3"/>
 <circle cx="450" cy="190" r="5" fill="#14b8a6" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.450;0.470;.97;1" dur="14s" repeatCount="indefinite"/></circle>
-<g><path d="M388 220 h40 l6 -8 h78 v78 h-124z" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+<g><animate attributeName="opacity" values=".18;.18;1;1;.18" keyTimes="0;0.450;0.470;.97;1" dur="14s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 14;0 14;0 0;0 0;0 14" keyTimes="0;0.450;0.470;.97;1" dur="14s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1;.4 0 .6 1" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 -3;0 0" dur="3.2s" begin="1.35s" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/><path d="M388 220 h40 l6 -8 h78 v78 h-124z" fill="#111827" stroke="#334155" stroke-width="1.5"/>
 <text x="396" y="236" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#64748b">CASE 04 · NOV</text>
 <text x="396" y="254" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#f8fafc">Podium</text>
 <text x="396" y="266" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" fill="#94a3b8">Builder.io Agent-Native</text>
@@ -41,7 +41,7 @@
 <line x1="567" y1="190" x2="567" y2="168" stroke="#334155" stroke-width="2" stroke-dasharray="3 3"/>
 <circle cx="567" cy="190" r="8" fill="#0b1120" stroke="#334155" stroke-width="3"/>
 <circle cx="567" cy="190" r="5" fill="#14b8a6" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.585;0.605;.97;1" dur="14s" repeatCount="indefinite"/></circle>
-<g><path d="M505 106 h40 l6 -8 h78 v78 h-124z" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+<g><animate attributeName="opacity" values=".18;.18;1;1;.18" keyTimes="0;0.585;0.605;.97;1" dur="14s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 -14;0 -14;0 0;0 0;0 -14" keyTimes="0;0.585;0.605;.97;1" dur="14s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1;.4 0 .6 1" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 -3;0 0" dur="3.2s" begin="1.80s" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/><path d="M505 106 h40 l6 -8 h78 v78 h-124z" fill="#111827" stroke="#334155" stroke-width="1.5"/>
 <text x="513" y="122" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#64748b">CASE 05 · NOV</text>
 <text x="513" y="140" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#f8fafc">Verdict</text>
 <text x="513" y="152" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" fill="#94a3b8">OpenServ SERV 02</text>
@@ -49,7 +49,7 @@
 <line x1="683" y1="190" x2="683" y2="212" stroke="#334155" stroke-width="2" stroke-dasharray="3 3"/>
 <circle cx="683" cy="190" r="8" fill="#0b1120" stroke="#334155" stroke-width="3"/>
 <circle cx="683" cy="190" r="5" fill="#fbbf24" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.719;0.739;.97;1" dur="14s" repeatCount="indefinite"/></circle>
-<g><path d="M621 220 h40 l6 -8 h78 v78 h-124z" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+<g><animate attributeName="opacity" values=".18;.18;1;1;.18" keyTimes="0;0.719;0.739;.97;1" dur="14s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 14;0 14;0 0;0 0;0 14" keyTimes="0;0.719;0.739;.97;1" dur="14s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1;.4 0 .6 1" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 -3;0 0" dur="3.2s" begin="2.25s" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/><path d="M621 220 h40 l6 -8 h78 v78 h-124z" fill="#111827" stroke="#334155" stroke-width="1.5"/>
 <text x="629" y="236" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#64748b">CASE 06 · DEC</text>
 <text x="629" y="254" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#f8fafc">Verdict</text>
 <text x="629" y="266" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" fill="#94a3b8">Kite AI</text>
@@ -57,7 +57,7 @@
 <line x1="800" y1="190" x2="800" y2="168" stroke="#334155" stroke-width="2" stroke-dasharray="3 3"/>
 <circle cx="800" cy="190" r="8" fill="#0b1120" stroke="#334155" stroke-width="3"/>
 <circle cx="800" cy="190" r="5" fill="#22c55e" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.854;0.874;.97;1" dur="14s" repeatCount="indefinite"/></circle>
-<g><path d="M738 106 h40 l6 -8 h78 v78 h-124z" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+<g><animate attributeName="opacity" values=".18;.18;1;1;.18" keyTimes="0;0.854;0.874;.97;1" dur="14s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 -14;0 -14;0 0;0 0;0 -14" keyTimes="0;0.854;0.874;.97;1" dur="14s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1;.4 0 .6 1" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 -3;0 0" dur="3.2s" begin="2.70s" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/><path d="M738 106 h40 l6 -8 h78 v78 h-124z" fill="#111827" stroke="#334155" stroke-width="1.5"/>
 <text x="746" y="122" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#64748b">CASE 07 · DEC</text>
 <text x="746" y="140" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#f8fafc">TLine</text>
 <text x="746" y="152" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" fill="#94a3b8">CoinGecko Long Tail</text>
