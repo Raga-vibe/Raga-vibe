@@ -78,7 +78,7 @@ RULE ......... no verdict without evidence
 ---
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Raga-vibe&bg_color=0f172a&color=14b8a6&line=14b8a6&point=f8fafc&area=true&hide_border=true" width="100%" alt="Raga's contribution activity"/>
+  <img src="https://streak-stats.demolab.com/?user=Raga-vibe&background=0f172a&ring=14b8a6&fire=14b8a6&currStreakLabel=14b8a6&sideLabels=f8fafc&currStreakNum=f8fafc&sideNums=f8fafc&dates=94a3b8&stroke=1e293b&hide_border=true" alt="Raga's contribution streak"/>
 </p>
 
 <p align="center"><sub>Case closed only when the evidence says so.</sub></p>
