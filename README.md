@@ -32,12 +32,21 @@ RULE ......... no verdict without evidence
 | Case | The claim | Evidence | Status |
 |---|---|---|---|
 | **[TLine](https://github.com/Raga-vibe/tline)** | A Solana token's market cap is not what you could sell it for | Collateral haircut from live CoinGecko pool depth, Jupiter exit quote, Solana Memo receipts, whole-wallet check · [live](https://tline-nine.vercel.app) | 🟢 Live |
+
+<details>
+<summary><b>📂 6 more open cases</b></summary>
+<br>
+
+| Case | The claim | Evidence | Status |
+|---|---|---|---|
 | **[Verdict](https://github.com/Raga-vibe/verdict-api)** | AI agents can buy a second opinion for 2–5¢ before they act | x402 on Kite, SERV reasoning, quoted sources, injection checks · [live](https://verdict-api-t50q.onrender.com) | 🟢 Live |
 | **[Oathfold](https://github.com/Raga-vibe/Oathfold)** | Make the promise before the result | Commit, reveal, outcome on a verifiable record · [live](https://oathfold.vercel.app) | 🟢 Live |
 | **[VaultOS](https://github.com/Raga-vibe/vaultos)** | An agent wallet that can't overspend | AI advises, policy engine approves, AgentKit executes on Base Sepolia · [live](https://vaultos-rust.vercel.app) | 🟡 Testnet |
 | **[Podium](https://github.com/Raga-vibe/podium)** | Any hackathon page becomes a mission board | Agent-Native app with live coaching · [live](https://podium-fawn.vercel.app) | 🟢 Live |
 | **[Keel](https://github.com/Raga-vibe/keel)** | Businesses can hedge future costs on Hyperliquid | Hedge engine, risk guardian, paper mode · [live](https://keel-seven-lilac.vercel.app) | 🟡 Paper mode |
 | **[ArcLens](https://github.com/Raga-vibe/ArcLens)** | Arc wallet activity, explained in plain English | USDC flows, on-chain verifiable reports · [live](https://arclens-three.vercel.app) | 🟢 Live |
+
+</details>
 
 <details>
 <summary><b>📦 Archived cases</b></summary>
