@@ -23,7 +23,7 @@ RULE ......... no verdict without evidence
                every failure fails closed
 ```
 
-<p align="center"><img src="caselog.svg" width="100%" alt="Case log 2026: six hackathon cases verified along a timeline"/></p>
+<p align="center"><img src="caselog.svg" width="100%" alt="Case log 2026: seven hackathon cases verified along a timeline"/></p>
 
 ---
 
@@ -31,6 +31,7 @@ RULE ......... no verdict without evidence
 
 | Case | The claim | Evidence | Status |
 |---|---|---|---|
+| **[TLine](https://github.com/Raga-vibe/tline)** | A Solana token's market cap is not what you could sell it for | Collateral haircut from live CoinGecko pool depth, Jupiter exit quote, Solana Memo receipts, whole-wallet check · [live](https://tline-nine.vercel.app) | 🟢 Live |
 | **[Verdict](https://github.com/Raga-vibe/verdict-api)** | AI agents can buy a second opinion for 2–5¢ before they act | x402 on Kite, SERV reasoning, quoted sources, injection checks · [live](https://verdict-api-t50q.onrender.com) | 🟢 Live |
 | **[Oathfold](https://github.com/Raga-vibe/Oathfold)** | Make the promise before the result | Commit, reveal, outcome on a verifiable record · [live](https://oathfold.vercel.app) | 🟢 Live |
 | **[VaultOS](https://github.com/Raga-vibe/vaultos)** | An agent wallet that can't overspend | AI advises, policy engine approves, AgentKit executes on Base Sepolia · [live](https://vaultos-rust.vercel.app) | 🟡 Testnet |
