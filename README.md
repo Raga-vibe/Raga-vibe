@@ -23,6 +23,8 @@ RULE ......... no verdict without evidence
                every failure fails closed
 ```
 
+<p align="center"><img src="caselog.svg" width="100%" alt="Case log 2026: six hackathon cases verified along a timeline"/></p>
+
 ---
 
 ### 📁 Open Case Files
