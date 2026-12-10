@@ -1,18 +1,84 @@
-Hi, I'm Raga.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f172a,100:14b8a6&text=RAGA&fontColor=f8fafc&fontSize=70&fontAlignY=38&desc=Claims%20are%20cheap.%20I%20ship%20the%20receipt.&descAlignY=60&descSize=18" width="100%" alt="Raga: claims are cheap, I ship the receipt"/>
+</p>
 
-I build AI agents, data, data tools, web apps and on-chain payments.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2800&pause=900&color=14B8A6&center=true&vCenter=true&width=620&lines=AI+agents+that+have+to+prove+what+they+say;Deterministic+checks+first.+AI+explains+last.;Statistician+turned+on-chain+builder+%F0%9F%87%B3%F0%9F%87%AC" alt="Typing intro"/>
+</p>
 
-### Featured
-- Podium - turn any hackathon page into a live mission board, and get coached toward a winning entry. Live: https://podium-82hb.onrender.com
-- Verdict API - a paid second opinion for AI agents: 2c claim, 3c link, 5c token over x402 on Kite, with quoted evidence. Live: https://verdict-api-t50q.onrender.com
-- VaultOS - a policy-controlled autonomous wallet on Base Sepolia, with Coinbase AgentKit.
-- ArcLens - explore Arc mainnet activity through USDC flows and plain-English summaries.
-- InsightFlow - a no-code AI data analyst for CSV and Excel files.
-- Keel - plan and monitor hedges on Hyperliquid HIP-3 markets.
+<p align="center">
+  <a href="https://ragafolio.space"><img src="https://img.shields.io/badge/ragafolio.space-0f172a?style=for-the-badge&logo=googlechrome&logoColor=14b8a6"/></a>
+  <a href="https://x.com/RagaCrypt"><img src="https://img.shields.io/badge/@RagaCrypt-0f172a?style=for-the-badge&logo=x&logoColor=white"/></a>
+</p>
 
-### Stack
-TypeScript, Python, Next.js, Node.js, Postgres, x402, Kite, Base, Solana
+---
 
-### Find me
-- Site: https://ragafolio.space
-- X: https://x.com/RagaCrypt
+### 🗂️ The Desk
+
+```text
+ANALYST ...... Raga · Nigeria · B.Tech Statistics
+BEAT ......... agent verification · safe agent spending · on-chain receipts
+RULE ......... no verdict without evidence
+               no payment on an unverifiable AI claim
+               every failure fails closed
+```
+
+---
+
+### 📁 Open Case Files
+
+| Case | The claim | Evidence | Status |
+|---|---|---|---|
+| **[Verdict](https://github.com/Raga-vibe/verdict-api)** | AI agents can buy a second opinion for 2–5¢ before they act | x402 on Kite, SERV reasoning, quoted sources, injection checks · [live](https://verdict-api-t50q.onrender.com) | 🟢 Live |
+| **[Oathfold](https://github.com/Raga-vibe/Oathfold)** | Make the promise before the result | Commit, reveal, outcome on a verifiable record · [live](https://oathfold.vercel.app) | 🟢 Live |
+| **[VaultOS](https://github.com/Raga-vibe/vaultos)** | An agent wallet that can't overspend | AI advises, policy engine approves, AgentKit executes on Base Sepolia · [live](https://vaultos-rust.vercel.app) | 🟡 Testnet |
+| **[Podium](https://github.com/Raga-vibe/podium)** | Any hackathon page becomes a mission board | Agent-Native app with live coaching · [live](https://podium-fawn.vercel.app) | 🟢 Live |
+| **[Keel](https://github.com/Raga-vibe/keel)** | Businesses can hedge future costs on Hyperliquid | Hedge engine, risk guardian, paper mode · [live](https://keel-seven-lilac.vercel.app) | 🟡 Paper mode |
+| **[ArcLens](https://github.com/Raga-vibe/ArcLens)** | Arc wallet activity, explained in plain English | USDC flows, on-chain verifiable reports · [live](https://arclens-three.vercel.app) | 🟢 Live |
+
+<details>
+<summary><b>📦 Archived cases</b></summary>
+<br>
+
+- **[InsightFlow](https://github.com/Raga-vibe/insightflow)** · no-code AI data analyst for CSV and Excel
+- **[Truth Desk](https://github.com/Raga-vibe/truth-desk)** · voice note in, verified verdict out
+- **[PaperTrail](https://github.com/Raga-vibe/papertrail)** · arXiv brief where every quote is checked against the paper
+- **[Anchor](https://github.com/Raga-vibe/anchor)** · tokenized US stocks on Solana, price-checked with Pyth
+
+</details>
+
+---
+
+### 🧾 Track Record
+
+| Event | Case | Outcome |
+|---|---|---|
+| Kite AI ecosystem | Verdict | 💠 Rewarded 100 $KITE |
+| OpenServ SERV Hackathon 02, Kite track | Verdict | ✅ Submitted |
+| Colosseum Crypto World's Fair, Hyperliquid | Keel | ✅ Submitted |
+| Builder.io Agent-Native Hackathon | Podium | ✅ Submitted |
+| OpenServ SERV Hackathon 01 | VaultOS | ✅ Submitted |
+| AI Builders Hackathon 2026 | InsightFlow | 📜 Certificate |
+
+---
+
+### 🧰 Tools of the Trade
+
+![TypeScript](https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=3178C6)
+![Python](https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=3776AB)
+![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-0f172a?style=flat-square&logo=nodedotjs&logoColor=339933)
+![Postgres](https://img.shields.io/badge/Postgres-0f172a?style=flat-square&logo=postgresql&logoColor=4169E1)
+![Solana](https://img.shields.io/badge/Solana-0f172a?style=flat-square&logo=solana&logoColor=9945FF)
+![Base](https://img.shields.io/badge/Base-0f172a?style=flat-square&logo=coinbase&logoColor=0052FF)
+![x402](https://img.shields.io/badge/x402-0f172a?style=flat-square&logoColor=14b8a6)
+![Kite](https://img.shields.io/badge/Kite_AI-0f172a?style=flat-square)
+![R / Stats](https://img.shields.io/badge/Statistics-0f172a?style=flat-square&logo=r&logoColor=276DC3)
+
+---
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Raga-vibe&bg_color=0f172a&color=14b8a6&line=14b8a6&point=f8fafc&area=true&hide_border=true" width="100%" alt="Raga's contribution activity"/>
+</p>
+
+<p align="center"><sub>Case closed only when the evidence says so.</sub></p>
