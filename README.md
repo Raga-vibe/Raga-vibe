@@ -23,7 +23,7 @@ RULE ......... no verdict without evidence
                every failure fails closed
 ```
 
-<p align="center"><img src="caselog.svg" width="100%" alt="Case log 2026: seven hackathon cases verified along a timeline"/></p>
+<p align="center"><img src="caselog.svg" width="100%" alt="Case log 2026: eight hackathon cases verified along a timeline"/></p>
 
 ---
 
@@ -56,6 +56,9 @@ RULE ......... no verdict without evidence
 - **[Truth Desk](https://github.com/Raga-vibe/truth-desk)** · voice note in, verified verdict out
 - **[PaperTrail](https://github.com/Raga-vibe/papertrail)** · arXiv brief where every quote is checked against the paper
 - **[Anchor](https://github.com/Raga-vibe/anchor)** · tokenized US stocks on Solana, price-checked with Pyth
+- **[Halo](https://github.com/Raga-vibe/halo)** · live crypto market and on-chain intelligence terminal · [live](https://halo-ten-phi.vercel.app)
+- **[Aura](https://github.com/Raga-vibe/aura-intelligence-platform)** · autonomous data intelligence platform concept · [live](https://aura-intelligence-platform.vercel.app)
+- **[Qwen HTML Experiments](https://github.com/Raga-vibe/Qwen3.8-HTML-EXP)** · 30 interactive creative experiments in one page · [live](https://raga-vibe.github.io/Qwen3.8-HTML-EXP/)
 
 </details>
 
@@ -67,6 +70,7 @@ RULE ......... no verdict without evidence
 |---|---|---|
 | Kite AI ecosystem | Verdict | 💠 Rewarded 100 $KITE |
 | OpenServ SERV Hackathon 02, Kite track | Verdict | ✅ Submitted |
+| Agentware (Hackathon Raptors), Research track | PaperTrail | ✅ Submitted |
 | Colosseum Crypto World's Fair, Hyperliquid | Keel | ✅ Submitted |
 | Builder.io Agent-Native Hackathon | Podium | ✅ Submitted |
 | OpenServ SERV Hackathon 01 | VaultOS | ✅ Submitted |
