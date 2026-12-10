@@ -23,7 +23,7 @@ RULE ......... no verdict without evidence
                every failure fails closed
 ```
 
-<p align="center"><img src="caselog.svg" width="100%" alt="Case log 2026: eight hackathon cases verified along a timeline"/></p>
+<p align="center"><img src="caselog.svg" width="100%" alt="Case log 2026: nine hackathon cases verified along a timeline"/></p>
 
 ---
 
@@ -70,6 +70,7 @@ RULE ......... no verdict without evidence
 |---|---|---|
 | Kite AI ecosystem | Verdict | 💠 Rewarded 100 $KITE |
 | OpenServ SERV Hackathon 02, Kite track | Verdict | ✅ Submitted |
+| Hacksgiving 2026 (Fly.io) | Truth Desk | ✅ Submitted |
 | Agentware (Hackathon Raptors), Research track | PaperTrail | ✅ Submitted |
 | Colosseum Crypto World's Fair, Hyperliquid | Keel | ✅ Submitted |
 | Builder.io Agent-Native Hackathon | Podium | ✅ Submitted |
