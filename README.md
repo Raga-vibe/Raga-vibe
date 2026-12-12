@@ -23,7 +23,7 @@ RULE ......... no verdict without evidence
                every failure fails closed
 ```
 
-<p align="center"><img src="caselog-v3.svg" width="100%" alt="Case log 2026: nine hackathon cases verified along a timeline"/></p>
+<p align="center"><img src="caselog-v4.svg" width="100%" alt="Case log 2026: nine hackathon cases verified along a timeline"/></p>
 
 ---
 
@@ -68,6 +68,7 @@ RULE ......... no verdict without evidence
 
 | Event | Case | Outcome |
 |---|---|---|
+| Long Tail (CoinGecko x Superteam), Analytics track | TLine | ✅ Submitted |
 | Kite AI ecosystem | Verdict | 💠 Rewarded 100 $KITE |
 | OpenServ SERV Hackathon 02, Kite track | Verdict | ✅ Submitted |
 | Hacksgiving 2026 (Fly.io) | Truth Desk | ✅ Submitted |
